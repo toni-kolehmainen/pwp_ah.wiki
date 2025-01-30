@@ -32,11 +32,11 @@ In this chapter, the students&nbsp;<strong>must modify their API to use hypermed
 ---
 <details>
 <summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 15 points)</strong>
+:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 18 points)</strong>
 </summary>
 
 <bloquote>
-You can get a maximum of 15 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
+You can get a maximum of 18 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
 </bloquote>
 
 </details>
@@ -121,7 +121,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
 
 ---
 ## Justification on Hypermedia Implementation
@@ -179,6 +179,14 @@ For all resources you must cover:
 
 :pencil2: <em>Put the link to your API documentation here</em>
 
+
+---
+
+## Use of AI
+
+---
+
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 ---
 

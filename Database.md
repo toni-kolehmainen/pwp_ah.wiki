@@ -127,6 +127,7 @@ Categories Obejct
 |id||||| |
 |name||||| |
 |description||||| |
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---

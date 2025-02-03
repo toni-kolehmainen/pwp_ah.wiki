@@ -78,14 +78,55 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
-
+User Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Id|Number|Auto created, so can't take value|Automaticly created primary key.|Increment|Primary key|
+|Name|varchar(20)|Takes a string that is under twenty letters and can't be null|Contains username|-|-| 
+|Nickname|varchar(20)|Takes a string that is under twenty letters and can be null|contains user nickname|-|-| 
+|email|varchar(50)|Takes a string that is under 50 letters and can't be null|contains user email|-|-| 
+|password|varchar(20)|Takes a string that is under 20 and can't be null. Should be also tokenized.|contains user password|-|-|
 
+Bids Obejct
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Id||||| |
+|auction id||||| |
+|buyer id||||| |
+|amount||||| |
+|buy time||||| |
+
+Item Obejct
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Id||||| |
+|Name||||| |
+|seller id||||| |
+|category id||||| |
+
+Auction Obejct
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Id||||| |
+|description||||| |
+|item id||||| |
+|seller id||||| |
+|start time||||| |
+|end time||||| |
+|start price||||| |
+|current price||||| |
+
+Categories Obejct
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id||||| |
+|name||||| |
+|description||||| |
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---

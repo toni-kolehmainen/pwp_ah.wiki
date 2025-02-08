@@ -82,51 +82,53 @@ User Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|Number|Auto created, so can't take value|Automaticly created primary key.|Increment|Primary key|
-|Name|varchar(20)|Takes a string that is under twenty letters and can't be null|Contains username|-|-| 
-|Nickname|varchar(20)|Takes a string that is under twenty letters and can be null|contains user nickname|-|-| 
-|email|varchar(50)|Takes a string that is under 50 letters and can't be null|contains user email|-|-| 
-|password|varchar(20)|Takes a string that is under 20 and can't be null. Should be also tokenized.|contains user password|-|-|
+|Id|Int|Auto created|Automaticly created primary key.|Increment|Primary key|
+|Name|varchar(100)|Not null|Name of the user|Required|-| 
+|Nickname|varchar(20)|Optional|User's chosen nickname|Optional, Short text|-| 
+|email|Varchar(50)|Unique, Not null|User's email address|Unique, Required|-| 
+|phone|Varchar(20)|Not null|User's phone number|Required|-| 
+|password|Text|Not Null|Hashed password for authentication|Sensitive data, Hashed|-|
 
 Bids Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id||||| |
-|auction id||||| |
-|buyer id||||| |
-|amount||||| |
-|buy time||||| |
+|Id|Int|Auto created|Automatically created primary key| Increment| Primary key|
+|auction id|Int| Int value from Auction table, can't be null|Reference to the auction being bid on|Foreign key | Foreign key -> Auction(id)|
+|buyer id|Int| Int value (user id), can't be null|Reference to the user placing the bid|Foreign key|Foreign key -> Users(id)|
+|amount|Decimal(10,2)|must be positive|Bid amount in currency|Not null|-|
+|buy time|Timestamp|Defaults to current time|Time when the bid was placed|Not null|-|
 
 Item Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id||||| |
-|Name||||| |
-|seller id||||| |
-|category id||||| |
+|id|Int|Auto created|Automatically created primary key|Increment|Primary key|
+|name|Varchar(100)|Not null|Name of the item|Unique, required|-|
+|description|Text|Optional|Detailed description of the item|Long text storage|-|
+|seller id|Int|Values from Users.id|Reference to the user selling the item| Foreign key|Foreign key -> Users(id)|
+|category id|Int|Values from Categories.id|Reference to the item's category|Foreign key| Foreign key -> Categories(id)|
 
 Auction Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id||||| |
-|description||||| |
-|item id||||| |
-|seller id||||| |
-|start time||||| |
-|end time||||| |
-|start price||||| |
-|current price||||| |
+|Id|Int|Auto created|Automatically created primary key|Increment|Primary key|
+|description|Text|Optional|Short description of the auction|Long text storage|-|
+|item id|Int|Values from Item.id|Reference to the item being auctioned|Foreign key|Foreign key -> Item(id)|
+|seller id|Int|Values from Users.id| Reference to the seller| Foreign key| Foreign key -> Users(id)|
+|start time|Timestamp|Not null|Start time of the auction|Not null|-|
+|end time|Timestamp|Not null|End time of the auction|Not null|-|
+|start price|Decimal(10,2)|Must be positive|Initial price set by the seller|Not null|-|
+|current price|Decimal(10,2)|Defaults to starting price|Current highest bid price|Not null, Default 0.00|-|
 
 Categories Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id||||| |
-|name||||| |
-|description||||| |
+|id|Int|Auto created|Automatically created primary key|Increment|Primary key|
+|name|Varchar(100)|Unique, Not null|Name of the category|Unique, required|-|
+|description|Text|Optional|Detailed description of the category|Long text storage|-|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 

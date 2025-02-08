@@ -76,7 +76,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
-
+![Database diagram](uploads/448d6edbd82d4784e9aff04dcbb1c60c/database_diagram.png)
 :pencil2: *The table can have the following structure*
 User Obejct
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|

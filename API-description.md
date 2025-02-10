@@ -155,7 +155,9 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 :pencil2:
-Applications developed to browse auction items will be interested in using the Auction House API. To make the app usable for different users, the Item Search API (GET /items?category=new) is used to find a category of items within the application. In this way, the application will support the fast tracking of goods.
+The Auction House API serves many purposes. Therefore, for the example of a mobile bidding application (human client), they could use the GET /items?category=electronics&status=active endpoint to allow users to browse live auctions for electronics filtered by price range or bidding deadlines. This client would incorporate real-time bid updates using GET /auctions/{id}/bids while allowing authenticated users to place bids using POST /auctions/{id}/bids with JWT tokens.
+
+On the other side, there might be a complementary inventory synchronization service that can automate auction scheduling calling on POST /auctions with predefined item configurations and then synchronize stock levels from a warehouse database via PUT /items/{id}/quantity. For example, a logistic partner would perhaps use this to automatically delist an auction when items are damaged, thus making inventory accurate.
 
 
 ## Related work

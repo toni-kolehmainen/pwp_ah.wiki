@@ -188,13 +188,13 @@ The purpose of this task is to get more familiar with what an API is. This will 
 Unlike our API’s JSON-first approach, eBay relies on complex XML schemas and OAuth 2.0 authentication, requiring headers like `X-EBAY-API-IAF-TOKEN` for authorization.  
 
 ## GSA Auctions API  
-[GSA Auctions API](https://gsaauctions.gov) is a pure REST API providing read-only access to federal asset auctions.  
+[GSA Auctions API](https://gsaauctions.gov) is a REST API which provides read-only access to federal asset auctions.  
 - Supports `GET /auctions` endpoints
 - Offers JSON/XML responses with fields like `HighBidAmount` and `ReservePrice`  
 
-Unlike our API, it does not support bidding.It serves as a data feed for platforms like GSA Auctions which allows live auction display without any authentication barriers.  
+Unlike our API, it does not support bidding.It serves as a data feed for platforms like GSA Auctions which allows live auction display without any authentication barriers.
 
-# Key Differentiation  
+### Key Differentiation  
 
 | Feature              | Auction House API    | eBay Trading API          | GSA Auctions API  |
 |----------------------|---------------------|--------------------------|-------------------|

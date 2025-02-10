@@ -179,7 +179,30 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2:
-eBay’s Trading API is a similar sort of API likely to the Auction House API. It supports online auctions for managing, creating, and searching auction listings. Also, it has capabilities like listing items, bidding, and searching products in categories or using filters. Therefore, this is another CRUD REST API. CRUD is unique as it involves standard HTTP operations such as GET, POST, and PUT as of creation, read, update, and delete. As some people argue, the API is not a fully hypermedia REST API. Most client applications use this API, such as the eBay Mobile App, to list items, like the platform for bidding, and for tracking auction results.
+## eBay Trading API  
+[eBay’s Trading API](https://developer.ebay.com/docs) closely resembles our Auction House API. As a CRUD REST API, it supports:  
+- Item listing (`AddItem`)  
+- Bid management (`GetBids`)  
+- Order fulfillment via XML/SOAP requests  
+
+Unlike our API’s JSON-first approach, eBay relies on complex XML schemas and OAuth 2.0 authentication, requiring headers like `X-EBAY-API-IAF-TOKEN` for authorization.  
+
+## GSA Auctions API  
+[GSA Auctions API](https://gsaauctions.gov) is a pure REST API providing read-only access to federal asset auctions.  
+- Supports `GET /auctions` endpoints
+- Offers JSON/XML responses with fields like `HighBidAmount` and `ReservePrice`  
+
+Unlike our API, it does not support bidding.It serves as a data feed for platforms like GSA Auctions which allows live auction display without any authentication barriers.  
+
+# Key Differentiation  
+
+| Feature              | Auction House API    | eBay Trading API          | GSA Auctions API  |
+|----------------------|---------------------|--------------------------|-------------------|
+| Authentication   | JWT Tokens         | OAuth 2.0 + Signatures   | None (Public)    |
+| Schema Flexibility | Custom item metadata | Rigid eBay taxonomy     | Fixed federal fields |
+| Bid Management   | Real-time WebSocket | SOAP-based `PlaceOffer` | Not supported    |
+
+
 
 
 ---

@@ -179,7 +179,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2:
-## eBay Trading API  
+### eBay Trading API  
 [eBay’s Trading API](https://developer.ebay.com/docs) closely resembles our Auction House API. As a CRUD REST API, it supports:  
 - Item listing (`AddItem`)  
 - Bid management (`GetBids`)  
@@ -187,7 +187,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 Unlike our API’s JSON-first approach, eBay relies on complex XML schemas and OAuth 2.0 authentication, requiring headers like `X-EBAY-API-IAF-TOKEN` for authorization.  
 
-## GSA Auctions API  
+### GSA Auctions API  
 [GSA Auctions API](https://gsaauctions.gov) is a REST API which provides read-only access to federal asset auctions.  
 - Supports `GET /auctions` endpoints
 - Offers JSON/XML responses with fields like `HighBidAmount` and `ReservePrice`  

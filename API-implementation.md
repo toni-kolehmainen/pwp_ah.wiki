@@ -134,7 +134,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-I haven't found any main errors. Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors.
+I haven't found any big errors. Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors.
 
 ---
 

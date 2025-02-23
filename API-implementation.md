@@ -134,6 +134,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
+I haven't found any main errors. Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors.
+
 ---
 
 ## REST conformance
@@ -199,6 +201,8 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: *Write your text here*
 
+For each resource there is own json schema. There is library called avj that handles the validation. Currently the shcema follows the models. Meaning that it expects certain values to be included, but some values can be missing. Last part was for post. Also, put might need the schema validation. One way of doing this is to have list of valid keys and the schema check that there is no other keys and the key values are valid. In schema validation you can set how many keys you can update at once.*
+
 ---
 
 ### Caching
@@ -233,6 +237,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil2: *Write your text here*
 
+Current authentication is set for adding an auction and bids. This basically means that you need to register before you can bid or add an item to the auction. Plan To get the tokens is that you need to sign up to auction house and then sign in. When user login his credentials are checked and the user gets bearer token as response. For the token, we can set it to last for example 24 hours before it is not valid anymore. 
+
 ---
 
 ## Use of AI
@@ -241,12 +247,14 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+Github copilot. To quicly create to basic example tests and the basic controller functions with for example creating object to database and returning the response.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|node template (other than tests, controller), (test,controller, json schema) for users, user, catogory, authentication|Toni Kolehmainen|6| 
 |||| 
 |||| 
 |||| 

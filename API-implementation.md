@@ -155,7 +155,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
-<strong>Addressability</strong> In auction house api each resource has its own controller that contains the <strong>uniform interface</strong> that the resource needs. This ensure that each post, get, put and delete have same effect for each resource. <strong>Addressability</strong> is visible with resources user and users, where user get request returns one user and users get request returns all the users. Both of the request have own address. For user query paramether makes sure that returned element is always the same. <strong>Statelessness</strong> shows that each request is handled on its own. For example authentication token is needed to send everytime when accessing auctions and bids post.
+<strong>Addressability</strong> In auction house api each resource has its own controller that contains the <strong>uniform interface</strong>. This ensure that each resource has its own and needed post, get, put and delete in its own URI. Continuing the <strong>addressability</strong>, it is visible with resources user and users, where user get request returns one user and users get request returns all the users. Both of the request have own address. For user, query paramether makes sure that returned element is always the same. <strong>Statelessness</strong> shows that each request is handled on its own. For example authentication token is needed to send everytime when accessing auctions and bids post.
 
 ---
 

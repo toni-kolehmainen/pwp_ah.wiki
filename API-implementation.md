@@ -54,10 +54,44 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+Auction house API table:
+| Resource      | URI                   | GET | POST | PUT | DELETE | 
+| ------------- | -------------         | --  | ---- | --  | -----  | 
+| Item          | /api/item/{item_id}/  | x | x | x | x | 
+| Items         | /api/items/           | x | x | - | - | 
+| User          | /api/user/{user_id}/  | x | x | x | x | 
+| Users         | /api/users/           | x | - | - | - | 
+| Auction       | /api/auction/{auction_id} | x | x | - | x | 
+| Auctions      | /api/auctions/         | x | - | - | x | 
+| Bid      | /api/bid/{bid_id}         | x | x | - | x | 
+| Bids      | /api/bids/         | x | - | - | x | 
+| Categories      | /api/categories/         | x | x | - | x | 
+| Register      | /api/register/         | - | x | - | - | 
+| Login      | /api/login         | - | x | - | - | 
+
+
+CLI application can be used to communicate with the auction house api. Here is example Client action list that can be done:
+1. Fetch Users (GET /users)
+    - Retrieve a list of all users and display their IDs and names
+2. Fetch Items (GET /items)
+    - Retrieve a list of all items and display their names, descriptions, and associated category IDs
+3. Fetch Categories (GET /categories)
+    - Retrieve a list of all categories and display their names and descriptions
+4. Create a New User (POST /users)
+    - Add a new user by providing their name, email, and other details
+5. Create a New Item (POST /items)
+    - Add a new item under a specific category and associate it with a seller (user)
+6. Update a Category (PUT /categories/id)
+    - Update the name or description of a specific category
+7. Delete an Item (DELETE /items/id)
+    - Remove an item from the database
+8. Register user (POST /register)
+    - Register user for first time
+9. Login user (POST /login/id)
+    - Login as user
+
+For Auxiliary Service we are thinking about an independent service that monitors auctions and notifies users about auctions nearing their end
+
 
 ---
 

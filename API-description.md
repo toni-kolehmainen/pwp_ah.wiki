@@ -98,10 +98,6 @@ This section is important because it outlines the concepts that you will later i
 The API of Auction House also alerts its users for new auctions or objects in an area in which they had already declared their interest. Users could establish the highest bid for an item. This would permit the system to submit bids for the buyers up until the end of their limit. 
 "</em>
 
-
-![Auction UML Diagram](uploads/448d6edbd82d4784e9aff04dcbb1c60c/AuctionDiagram.png)
-
-
 ![Auction house](uploads/448d6edbd82d4784e9aff04dcbb1c60c/auction_house.png)
 
 

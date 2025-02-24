@@ -97,47 +97,14 @@ This section is important because it outlines the concepts that you will later i
 
 The API of Auction House also alerts its users for new auctions or objects in an area in which they had already declared their interest. Users could establish the highest bid for an item. This would permit the system to submit bids for the buyers up until the end of their limit. 
 "</em>
+
+
 ![Auction UML Diagram](uploads/448d6edbd82d4784e9aff04dcbb1c60c/AuctionDiagram.png)
 
-Auction house API table:
-| Resource      | URI                   | GET | POST | PUT | DELETE | 
-| ------------- | -------------         | --  | ---- | --  | -----  | 
-| Item          | /api/item/{item_id}/  | x | x | x | x | 
-| Items         | /api/items/           | x | x | - | - | 
-| User          | /api/user/{user_id}/  | x | x | x | x | 
-| Users         | /api/users/           | x | x | - | - | 
-| Auction       | /api/auction/{auction_id} | x | x | - | x | 
-| Auctions      | /api/auctions/         | x | - | - | x | 
-| Bid      | /api/bid/{bid_id}         | x | x | - | x | 
-| Bids      | /api/bids/         | x | - | - | x | 
-| Categories      | /api/categories/         | x | x | - | x | 
-| Register      | /api/register/         | - | x | - | - | 
-| Login      | /api/login/{user_id}         | - | x | - | - | 
-
-
-CLI application can be used to communicate with the auction house api. Here is example Client action list that can be done:
-1. Fetch Users (GET /users)
-    - Retrieve a list of all users and display their IDs and names
-2. Fetch Items (GET /items)
-    - Retrieve a list of all items and display their names, descriptions, and associated category IDs
-3. Fetch Categories (GET /categories)
-    - Retrieve a list of all categories and display their names and descriptions
-4. Create a New User (POST /users)
-    - Add a new user by providing their name, email, and other details
-5. Create a New Item (POST /items)
-    - Add a new item under a specific category and associate it with a seller (user)
-6. Update a Category (PUT /categories/id)
-    - Update the name or description of a specific category
-7. Delete an Item (DELETE /items/id)
-    - Remove an item from the database
-8. Register user (POST /register)
-    - Register user for first time
-9. Login user (POST /login/id)
-    - Login as user
-
-For Auxiliary Service we are thinking about an independent service that monitors auctions and notifies users about auctions nearing their end
 
 ![Auction house](uploads/448d6edbd82d4784e9aff04dcbb1c60c/auction_house.png)
+
+
 ---
 
 ## API uses

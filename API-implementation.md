@@ -66,7 +66,6 @@ Auction house API table:
 | Bid      | /api/bid/{bid_id}         | x | x | - | x | 
 | Bids      | /api/bids/         | x | - | - | x | 
 | Categories      | /api/categories/         | x | x | - | x | 
-| Register      | /api/register/         | - | x | - | - | 
 | Login      | /api/login         | - | x | - | - | 
 
 ---

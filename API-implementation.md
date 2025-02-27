@@ -69,30 +69,6 @@ Auction house API table:
 | Register      | /api/register/         | - | x | - | - | 
 | Login      | /api/login         | - | x | - | - | 
 
-
-CLI application can be used to communicate with the auction house api. Here is example Client action list that can be done:
-1. Fetch Users (GET /users)
-    - Retrieve a list of all users and display their IDs and names
-2. Fetch Items (GET /items)
-    - Retrieve a list of all items and display their names, descriptions, and associated category IDs
-3. Fetch Categories (GET /categories)
-    - Retrieve a list of all categories and display their names and descriptions
-4. Create a New User (POST /users)
-    - Add a new user by providing their name, email, and other details
-5. Create a New Item (POST /items)
-    - Add a new item under a specific category and associate it with a seller (user)
-6. Update a Category (PUT /categories/id)
-    - Update the name or description of a specific category
-7. Delete an Item (DELETE /items/id)
-    - Remove an item from the database
-8. Register user (POST /register)
-    - Register user for first time
-9. Login user (POST /login/id)
-    - Login as user
-
-For Auxiliary Service we are thinking about an independent service that monitors auctions and notifies users about auctions nearing their end
-
-
 ---
 
 ## Basic implementation
@@ -168,7 +144,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-I haven't found any big errors. Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors.
+Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors. When adding the amount it couldn't be between 0-1.
 
 ---
 

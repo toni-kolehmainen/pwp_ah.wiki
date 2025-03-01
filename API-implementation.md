@@ -212,7 +212,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: *Write your text here*
 
-For each resource there is own json schema. There is library called avj that handles the validation. Currently the shcema follows the models. Meaning that it expects certain values to be included, but some values can be missing. Last part was for post. Also, put might need the schema validation. One way of doing this is to have list of valid keys and the schema check that there is no other keys and the key values are valid. In schema validation you can set how many keys you can update at once.*
+For each resource there is own json schema. There is library called avj that handles the validation. Currently the shcema follows the models. Meaning that it expects certain values to be included, but some values can be missing. Last part was for post. Also, put might need the schema validation. One way of doing this is to have list of valid keys and the schema check that there is no other keys and the key values are valid. In schema validation you can set how many keys you can update at once.
 
 ---
 
@@ -248,7 +248,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil2: *Write your text here*
 
-Current authentication is set for adding an auction and bids. This basically means that you need to register before you can bid or add an item to the auction. Plan To get the tokens is that you need to sign up to auction house and then sign in. When user login his credentials are checked and the user gets bearer token as response. For the token, we can set it to last for example 24 hours before it is not valid anymore. 
+Current authentication is set for adding an auction and bids. This basically means that you need to register before you can bid or add an item to the auction. The plan is that you need to sign up to auction house and then sign in. When user login, his credentials are checked and the user gets bearer token as response. With the token user can add auction and add bids. For the token, we can set it to last for example 24 hours before it is not valid anymore. Then user needs to login again.
 
 ---
 

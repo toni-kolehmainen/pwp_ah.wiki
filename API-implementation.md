@@ -230,7 +230,17 @@ Explain your caching decisions here. Include an explanation for every GET method
 ---
 
 :pencil2: *Write your text here*
+For this project, we implemented a manual cache clearing approach that targets specific cache keys when related data changes. This method was chosen to maximize the performance during local development and provide more control over data refreshes compared to relying solely on automatic TTL (Time-to-Live) expiration. Manual caching helps prevent excessive API calls and ensures efficient data retrieval.
 
+GET Methods and Caching Strategy:
+- User List (GET /users) -> Cached for 5 minutes to reduce frequent database queries, as user data updates are infrequent.
+- Category List (GET /categories) -> Cached for 5 minutes, since categories do not change often.
+- Item List (GET /items) -> Cached for 5 minutes, as items are relatively static.
+- Bid List (GET /bids) -> Cached for 5 minutes, though bid data can change dynamically, the caching helps optimize read operations.
+- Auction List (GET /auctions) -> Cached for 5 minutes to improve response times, as auction listings are not updated constantly.
+
+Cache Invalidation:
+For POST, PUT, and DELETE requests, cache invalidation is triggered to ensure data consistency. Whenever a resource is created, updated, or deleted, the corresponding cache entries are cleared to prevent stale data from being served. This manual approach allows more precise control over cache refreshes compared to automatic TTL expiration alone.
 ---
 
 ### Authentication
@@ -259,6 +269,7 @@ Current authentication is set for adding an auction and bids. This basically mea
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 Github copilot. To quicly create to basic example tests and the basic controller functions with for example creating object to database and returning the response.
+Open Ai. Took help for understanding the tasks (apis writing and scehema validations) and performing tests on auction. For example to create a starter tempelate for auction.test.js file and added tests. (Haseeb)
 
 ---
 
@@ -266,7 +277,7 @@ Github copilot. To quicly create to basic example tests and the basic controller
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |node template (other than tests, controller), (test,controller, json schema) for users, user, catogory, authentication|Toni Kolehmainen|6| 
-|||| 
+|auction apis, auction tests script, auction schema validation, caching|Haseeb Ur Rehman|16| 
 |||| 
 |||| 
 

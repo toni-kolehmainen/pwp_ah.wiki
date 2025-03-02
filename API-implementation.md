@@ -278,7 +278,7 @@ Current authentication is set for adding an auction and bids. This basically mea
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|node template (other than tests, controller), (test,controller, json schema) for users, user, catogory, authentication|Toni Kolehmainen|20| 
+|node template/setup, test, controller for users, user, catogory,extras authentication, schema validation|Toni Kolehmainen|20| 
 |auction apis, auction tests script, auction schema validation, caching|Haseeb Ur Rehman|16| 
 |Client implementation, design, caching, code and testing|Miiro Kuosmanen|18| 
 |||| 

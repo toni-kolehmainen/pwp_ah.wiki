@@ -143,7 +143,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors. When adding the amount it couldn't be between 0-1.
+- Few things to mention are better way to return status codes and add better explanation to responses. Most of the biggest errors where fixed with postman. Tests mainly shows that the changes made doesn't create any errors. When adding the amount it couldn't be between 0-1.
+- While writing APIs, some scenarios are missed and not handled properly. Such functional testing scenarios help to identify where and how my api's responding. 
 
 ---
 
@@ -268,8 +269,8 @@ Current authentication is set for adding an auction and bids. This basically mea
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
-Github copilot. To quicly create to basic example tests and the basic controller functions with for example creating object to database and returning the response.
-Open Ai. Took help for understanding the tasks (apis writing and scehema validations) and performing tests on auction. For example to create a starter tempelate for auction.test.js file and added tests. (Haseeb)
+- Github copilot. To quicly create to basic example tests and the basic controller functions with for example creating object to database and returning the response.
+- Open Ai. Took help for understanding the tasks (apis writing and scehema validations) and performing tests on auction. For example to create a starter tempelate for auction.test.js file and added tests. (Haseeb)
 
 ---
 

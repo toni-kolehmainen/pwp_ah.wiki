@@ -242,6 +242,7 @@ GET Methods and Caching Strategy:
 
 Cache Invalidation:
 For POST, PUT, and DELETE requests, cache invalidation is triggered to ensure data consistency. Whenever a resource is created, updated, or deleted, the corresponding cache entries are cleared to prevent stale data from being served. This manual approach allows more precise control over cache refreshes compared to automatic TTL expiration alone.
+
 ---
 
 ### Authentication

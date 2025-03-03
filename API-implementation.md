@@ -270,8 +270,8 @@ Current authentication is set for adding an auction and bids. This basically mea
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
-- Github copilot. To quicly create to basic example tests and the basic controller functions with for example creating object to database and returning the response.
-- Open Ai. Took help for understanding the tasks (apis writing and scehema validations) and performing tests on auction. For example to create a starter tempelate for auction.test.js file and added tests. (Haseeb)
+- Github copilot. To quickly create to basic example tests and the basic controller functions with for example creating object to database and returning the response.
+- Open AI. Took help for understanding the tasks (apis writing and schema validations) and performing tests on auction. For example, to create a starter template for auction.test.js file and added tests. (Haseeb)
 
 ---
 
@@ -281,6 +281,6 @@ Current authentication is set for adding an auction and bids. This basically mea
 |node template/setup, test, controller for users, user, catogory,extras authentication, schema validation|Toni Kolehmainen|20| 
 |auction apis, auction tests script, auction schema validation, caching|Haseeb Ur Rehman|16| 
 |Client implementation, design, caching, code and testing|Miiro Kuosmanen|18| 
-|||| 
+|item apis, item test scripts, item schema validation, fixing minor issues|Md Mobusshar Islam|18| 
 
 

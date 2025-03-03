@@ -58,7 +58,7 @@ Auction house API table:
 | Resource      | URI                   | GET | POST | PUT | DELETE | 
 | ------------- | -------------         | --  | ---- | --  | -----  | 
 | Item          | /api/item/{item_id}/  | x | x | x | x | 
-| Items         | /api/items/           | x | x | - | - | 
+| Items         | /api/items/           | x | - | - | - | 
 | User          | /api/user/{user_id}/  | x | x | x | x | 
 | Users         | /api/users/           | x | - | - | - | 
 | Auction       | /api/auction/{auction_id} | x | x | - | x | 

@@ -179,7 +179,7 @@ Categories Obejct
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Code the models, instructions, little bit of database impletation.|Toni Kolehmainen|4h| 
 |||| 
 |||| 
 |||| 

@@ -57,16 +57,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 Auction house API table:
 | Resource      | URI                   | GET | POST | PUT | DELETE | 
 | ------------- | -------------         | --  | ---- | --  | -----  | 
-| Item          | /api/item/{item_id}/  | x | x | x | x | 
-| Items         | /api/items/           | x | - | - | - | 
-| User          | /api/user/{user_id}/  | x | x | x | x | 
-| Users         | /api/users/           | x | - | - | - | 
-| Auction       | /api/auction/{auction_id} | x | x | - | x | 
-| Auctions      | /api/auctions/         | x | - | - | x | 
-| Bid      | /api/bid/{bid_id}         | x | x | - | x | 
-| Bids      | /api/bids/         | x | - | - | x | 
-| Categories      | /api/categories/         | x | x | - | x | 
-| Login      | /api/login         | - | x | - | - | 
+| Item          | /api/item/{item_id}/  | x | - | x | x | 
+| Items         | /api/items/           | x | x | - | - | 
+| User          | /api/user/{user_id}/  | x | - | x | x | 
+| Users         | /api/users/           | x | x | - | - | 
+| Auction       | /api/auction/{auction_id} | x | - | - | x | 
+| Auctions      | /api/auctions?user={user_id} | x | x | - | x | 
+| Bid           | /api/bid/{bid_id}     | x | - | - | x | 
+| Bids          | /api/bids/            | x | x | - | x | 
+| Categories    | /api/categories/      | x | x | - | x | 
+| Login         | /api/login            | - | x | - | - | 
 
 ---
 

@@ -123,6 +123,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
 
+Fixed small mistakes with href. 
+
 ---
 ## Justification on Hypermedia Implementation
 

@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: *Toni Kolehmainen*
 
 ---
 ## Future Work
@@ -67,7 +65,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Client develop graphical user interface. Admin, interactions with the user*
 
 ---
 
@@ -87,7 +85,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: *For start maybe divide the task better. It would not be problem if some allready does next deadlines. More accurate.*
 
 ---
 
@@ -128,7 +126,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *I liked course implementation the meetings were very helpful to know what things in wiki or in code should be improved. Also, knowing the current points/grade were nice to know. That I wouldn't change. What I would hope for would be maybe extra part for development. CSC resources are find and should be option, but it would be nice if there was section for development in aws/azure. When they are the most used.*
 
 ---
 

@@ -191,6 +191,8 @@ For all resources you must cover:
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+ChatGPT to two things: create the profile properties based on models and conversation related to testing changes to hypermedia.
+
 ---
 
 ## Resources allocation

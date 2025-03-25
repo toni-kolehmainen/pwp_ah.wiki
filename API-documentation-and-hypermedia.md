@@ -123,7 +123,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
 
-Fixed small mistakes with href. 
+Fixed typos in href. 
 
 ---
 ## Justification on Hypermedia Implementation
@@ -142,6 +142,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <em>Write your text here </em>
 
+Chosen mediatype is HAL. It was easy to implement and understand. Also, it was quite simply to build top of the current json response. It can provide the basic needs like self, edit, delete, post, profile links. When getting more than one value, it provides the embedded to add links for each of the objects. With this the structure is consistent to client, so it should be easier to navigate.
 
 ---
 

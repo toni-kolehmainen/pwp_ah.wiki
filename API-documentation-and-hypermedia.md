@@ -123,7 +123,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
 
-Fixed typos in href. 
+Fixed typos in href. Noticed that the profile properties aren't matching the ones in the wiki.
 
 ---
 ## Justification on Hypermedia Implementation

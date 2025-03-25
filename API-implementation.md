@@ -61,7 +61,7 @@ Auction house API table:
 | all items     | /api/items/           | x | x | - | - | 
 | User          | /api/users/{user_id}/ | x | - | x | x | 
 | all Users     | /api/users/           | x | x | - | - | 
-| Auctions by user | /api/users/{user_id}/auctions | x | x | - | x |
+| Auctions by user | /api/users/{user_id}/auctions | x | - | - | - |
 | All Auctions  | /api/auctions         | x | x | - | - |
 | Bids by auction | /api/auctions/{auction_id}/bids | x | - | - | - |
 | Bid           | /api/bids/{bid_id}    | x | - | - | x |

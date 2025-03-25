@@ -64,7 +64,7 @@ Auction house API table:
 | Auction       | /api/auctions/{auction_id} | x | - | - | x | 
 | Auctions      | /api/auctions?user={user_id} | x | x | - | - | 
 | Bid           | /api/bids/{bid_id}     | x | - | - | x | 
-| Bids          | /api/bids/            | x | x | - | - | 
+| Bids          | /api/auctions/{auction_id}/bids | x | x | - | - | 
 | Categories    | /api/categories/      | x | x | - | x | 
 | Login         | /api/login            | - | x | - | - | 
 

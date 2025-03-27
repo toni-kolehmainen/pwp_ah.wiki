@@ -185,7 +185,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Currently there are two different aux services implemented. One is automated data cleaning/back up and the other is email sender. The data cleaning is done every monday midnight and the automation is done with package called cron. The cron calls function back up function that saves outdated auctions and bids to txt file. When the system has done the back up it deletes the outdated data from database. Outdated data is already ended auctions and they bids. The other aux service uses same package -> cron. It basically uses the package to listen ended auctions. When ended auction/auctions are found, it takes the highest bid and sends an email to that user notifying, that he/she has won the auction.*
+:pencil2: *Currently there are two different aux services implemented. One is automated data cleaning/back up and the other is email sender. The data cleaning is done every monday midnight and the automation is done with package called cron. The cron calls function back up function that saves outdated auctions and bids to txt file. When the system has done the back up it deletes the outdated data from database. Outdated data is already ended auctions and they bids. The other aux service uses same package -> cron. It basically uses the package to listens ended auctions by calling a function every minute to check ended auctions. When ended auction/auctions are found, it takes the highest bid and sends an email to that user notifying, that he/she has won the auction.*
 
 ---
 

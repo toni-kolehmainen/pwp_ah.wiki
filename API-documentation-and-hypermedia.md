@@ -198,7 +198,7 @@ ChatGPT to two things: create the profile properties based on models and convers
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Added meeting notes, small changes to wiki, hypermedia/profiles, test updates for hypermedia, improving test and lint score. Aux service (data_clean and backup for bids and auction, email send) |Toni Kolehmainen|23| 
 |||| 
 |||| 
 |||| 

@@ -180,7 +180,7 @@ Categories Obejct
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Code the models, instructions, little bit of database impletation.|Toni Kolehmainen|4h| 
-|Planning of database |Md Mobusshar Islam|2h| 
+|Planning of database implementation |Md Mobusshar Islam|2h| 
 |||| 
 |||| 
 |||| 

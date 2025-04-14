@@ -202,5 +202,5 @@ ChatGPT to two things: create the profile properties based on models and convers
 |:------: |:----------:|:----------------:|
 |Added meeting notes, small changes to wiki, hypermedia/profiles, test updates for hypermedia, improving test and lint score. Aux service (data_clean and backup for bids and auction, email send) |Toni Kolehmainen|23| 
 |Client development (missing endpoints, hypermedia usage changes and api tests), wiki updates |Miiro Kuosmanen|18| 
-|||| 
+|no- contribution ( just updated the code on my system) |Haseeb Ur Rehman|1| 
 |||| 

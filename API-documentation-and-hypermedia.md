@@ -182,7 +182,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>[Put the link to your API documentation here](http://localhost:3001/api-docs/)</em>
+:pencil2: <em>[Swagger API Documentation](http://localhost:3001/api-docs/): http://localhost:3001/api-docs/</em>
 
 
 ---

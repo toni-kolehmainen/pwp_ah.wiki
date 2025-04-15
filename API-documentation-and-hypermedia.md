@@ -182,7 +182,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>[Put the link to your API documentation here](http://localhost:3001/api-docs/)</em>
 
 
 ---
@@ -194,6 +194,7 @@ For all resources you must cover:
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 ChatGPT to two things: create the profile properties based on models and conversation related to testing changes to hypermedia.
+Github Co-pilot for Swagger API Documentation to ease repetitive tasks.
 
 ---
 
@@ -203,4 +204,4 @@ ChatGPT to two things: create the profile properties based on models and convers
 |Added meeting notes, small changes to wiki, hypermedia/profiles, test updates for hypermedia, improving test and lint score. Aux service (data_clean and backup for bids and auction, email send) |Toni Kolehmainen|23| 
 |Client development (missing endpoints, hypermedia usage changes and api tests), wiki updates |Miiro Kuosmanen|18| 
 |no- contribution ( just updated the code on my system) |Haseeb Ur Rehman|1| 
-|no- contribution |Md Mobusshar Islam|1| 
+|Swagger API Documentation Implementation |Md Mobusshar Islam|10| 

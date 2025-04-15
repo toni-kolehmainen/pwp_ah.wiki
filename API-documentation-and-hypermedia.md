@@ -182,7 +182,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>[Swagger API Documentation](http://localhost:3001/api-docs/): http://localhost:3001/api-docs/</em>
+:pencil2: <em>Swagger API Documentation: http://localhost:3001/api-docs/</em>
 
 
 ---
@@ -204,4 +204,4 @@ Github Co-pilot for Swagger API Documentation to ease repetitive tasks.
 |Added meeting notes, small changes to wiki, hypermedia/profiles, test updates for hypermedia, improving test and lint score. Aux service (data_clean and backup for bids and auction, email send) |Toni Kolehmainen|23| 
 |Client development (missing endpoints, hypermedia usage changes and api tests), wiki updates |Miiro Kuosmanen|18| 
 |no- contribution ( just updated the code on my system) |Haseeb Ur Rehman|1| 
-|Swagger API Documentation Implementation |Md Mobusshar Islam|10| 
+|Swagger API Documentation Implementation |Md Mobusshar Islam|12| 

@@ -182,7 +182,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Swagger API Documentation: http://localhost:3001/api-docs/</em>
+:pencil2: <em>Swagger API Documentation: https://hrhm47.github.io/swagger-docs-auctions/ </em>
 
 
 ---
@@ -195,6 +195,7 @@ For all resources you must cover:
 
 ChatGPT to two things: create the profile properties based on models and conversation related to testing changes to hypermedia.
 Github Co-pilot for Swagger API Documentation to ease repetitive tasks.
+Took help from Grok for hosting and writing script for Github action flow
 
 ---
 
@@ -203,5 +204,5 @@ Github Co-pilot for Swagger API Documentation to ease repetitive tasks.
 |:------: |:----------:|:----------------:|
 |Added meeting notes, small changes to wiki, hypermedia/profiles, test updates for hypermedia, improving test and lint score. Aux service (data_clean and backup for bids and auction, email send) |Toni Kolehmainen|23| 
 |Client development (missing endpoints, hypermedia usage changes and api tests), wiki updates |Miiro Kuosmanen|18| 
-|Working on API Documentation ( cross-checking APIs with modification and addition)...continue |Haseeb Ur Rehman|8| 
+|Working on API Documentation ( cross-checking APIs with modification and addition)|Haseeb Ur Rehman|20| 
 |Swagger API Documentation Implementation |Md Mobusshar Islam|12| 

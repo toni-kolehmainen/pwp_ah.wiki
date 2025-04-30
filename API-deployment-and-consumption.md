@@ -207,7 +207,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil2: *Put your diagram here*
 
-Add diagram
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/aux_diagram.drawio.png"></img>
 
 ---
 ## Auxiliary service implementation

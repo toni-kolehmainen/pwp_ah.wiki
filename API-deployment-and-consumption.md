@@ -185,7 +185,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Currently there are two different aux services implemented. One is automated data cleaning/back up and the other is email sender. The data cleaning is done every monday midnight and the automation is done with package called cron. The cron calls function back up function that saves outdated auctions and bids to txt file. When the system has done the back up it deletes the outdated data from database. Outdated data is already ended auctions and they bids. The other aux service uses same package -> cron. It basically uses the package to listens ended auctions by calling a function every minute to check ended auctions. When ended auction/auctions are found, it takes the highest bid and sends an email to that user notifying, that he/she has won the auction.*
+:pencil2: *Current aux service implemented sends email to user that has won the auction. Aux service uses package called cron. Cron package listens and sends queries to database every minute to find if there is ended auction. When ended auction/auctions are found, it takes the highest bid and sends an email to notify the user, that he/she has won the auction. This is the basic goal of the service. Easiest way to implement this was using ethereal email (https://ethereal.email/). It is local SMTP service to test the service without actually deploying it. There is quite simple reason why we did this. It solves problem of generating fake users, so that the demoing in live would be much easier than using real SMTP like Gmail. *
 
 ---
 

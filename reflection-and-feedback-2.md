@@ -65,7 +65,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Client develop graphical user interface. Admin, interactions with the user*
+:pencil2: *Development of Web client (graphical user interface). This could add visibility currently works only on computer desktop. For admin user develop somekind of panel to control users like delete and ban. This can help to control malicious users. Additionally, more complicated idea could be ways to detect malicious action and automate banning or flagging the user. Further development add payment pipelines to auction. This you could add tiers for adding the auction with larger amount of visibility on the site. For user, payment pipeline would remove need of buying the item with cash and in-person transaction. So, the transaction is done by card and send the item in package, which is much more user friendly approach.*
 
 ---
 

@@ -85,7 +85,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *For start maybe divide the task better. It would not be problem if some allready does next deadlines. More accurate.*
+:pencil2: *For start, task distribution could have been better, as this seemed to be one of the biggest issues. Additionally, when someone did not complete their tasks, we should have addressed it earlier. This and compination of other things caused problems that some members dropped from the sled which then showed as of confusion on their part. Not knowing what to do. This maybe could have been solved by given more accurate info or taking the time and directly messaging the tasks via Discord.
+
+Content of the project was ok. It contained the needed resources. The only thing that could have been improved was updating the changes discussed in the meetings after the meeting, rather than at the end of the project. This caused some unnecessary work.
 
 ---
 
@@ -106,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *The main difficulty was in working as a team. Most of the time, challenges arose when certain tasks were dependent on others. Meaning, first we had to complete one task then proceed to next one. In some cases, the first task took quite a while to complete which then delayed others. For me, the easiest part was developing the API. I already had some experience, which helped a lot. In many cases, I found myself in a situation where I either had to keep asking if something is done or do it myself. In the end, I decided it was much easier to complete the tasks myself rather than wait the final days of deadlines.*
 
 ---
 

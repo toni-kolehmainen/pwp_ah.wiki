@@ -254,6 +254,7 @@ Please, note that if you are creating an auxiliary service, you do not need to c
 
 ## Deployment architecture
 ### Overview
+This system is deployed in a production environment using a cloud-based virtual machine on Microsoft Azure. The application runs inside Docker containers, orchestrated via Docker Compose, and is exposed through a reverse proxy (NGINX). The system consists of multiple services communicating via internal networking.
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -290,7 +291,16 @@ List all components you are using and a description of the role and functionalit
 ---
 
 :pencil2: *Add your text here*
-
+| Component           | Description                                                                                  | Alternatives                         |
+|---------------------|----------------------------------------------------------------------------------------------|--------------------------------------|
+| **Azure VM**         | Hosts the application in the cloud, providing public IP access and a secure, scalable environment. | AWS EC2, Google Compute Engine       |
+| **Docker**           | Containers isolate each part of the app, making it portable, reproducible, and easier to manage. | Podman              |
+| **Docker Compose**   | Orchestrates the multi-container setup (API, DB, NGINX, email service) using one config file. | Kubernetes (for larger scale)        |
+| **NGINX**            | Acts as a reverse proxy and web server, forwarding external traffic to the Node.js API.     | Apache, Caddy                        |
+| **Node.js (API)**    | Serves the core business logic and routes. Works as an application server via Express.js.   | Python + FastAPI, Java + Spring Boot, C# + .NET |
+| **PostgreSQL**       | Stores persistent application data (users, content, etc.)                                    | MySQL, SQLite                        |
+| **Email Service**    | Sends emails using an external SMTP provider; runs as a microservice.                        | Cron job + mail agent, 3rd-party API |
+| **restart: always**  | Docker restart policy ensures services auto-recover after crash or VM reboot.               | systemd, Supervisor, PM2             |
 ---
 
 ## Deployment

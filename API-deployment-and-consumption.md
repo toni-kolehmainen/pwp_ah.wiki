@@ -271,7 +271,7 @@ You must provide an architecture diagram of the system ready for production depl
 ---
 
 :pencil2: *Add your diagram here*
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/azure.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/azure2.png"></img>
 ---
 
 ### Tools description

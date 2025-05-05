@@ -271,7 +271,7 @@ You must provide an architecture diagram of the system ready for production depl
 ---
 
 :pencil2: *Add your diagram here*
-
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/azure.png"></img>
 ---
 
 ### Tools description
@@ -299,7 +299,6 @@ List all components you are using and a description of the role and functionalit
 | **NGINX**            | Acts as a reverse proxy and web server, forwarding external traffic to the Node.js API.     | Apache, Caddy                        |
 | **Node.js (API)**    | Serves the core business logic and routes. Works as an application server via Express.js.   | Python + FastAPI, Java + Spring Boot, C# + .NET |
 | **PostgreSQL**       | Stores persistent application data (users, content, etc.)                                    | MySQL, SQLite                        |
-| **Email Service**    | Sends emails using an external SMTP provider; runs as a microservice.                        | Cron job + mail agent, 3rd-party API |
 | **restart: always**  | Docker restart policy ensures services auto-recover after crash or VM reboot.               | systemd, Supervisor, PM2             |
 ---
 

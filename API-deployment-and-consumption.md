@@ -349,7 +349,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Aux service & hypermedia update, planning, docker.|Toni Kolehmainen|7|
-|||| 
+|Client, deployment, documentation|Miiro Kuosmanen|| 
 |||| 
 |||| 
 |||| 

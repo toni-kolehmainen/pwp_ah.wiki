@@ -9,6 +9,8 @@
 List here all what can be consired as extra work.
 </bloquote>
 
+Aux service
+
 </details>
 
 ---
@@ -21,26 +23,6 @@ List here all what can be consired as extra work.
 
 <bloquote>
 You can get a maximum of 15 points. Those points can only be used if the student has the minimum points to pass the course. Hence, extra work cannot be used to get enough points to pass the course.
-</bloquote>
-
-</details>
-
----
-
----
-<details>
-<summary>
-&#9998;&#65039; <strong>Our extra work suggestion</strong>
-</summary>
-
-<bloquote>
-- Api stores and cleans tables. lets say every 7 days.
-
-- Automated deployment
-
-- gRPC makes sense for bids
-
-- 
 </bloquote>
 
 </details>

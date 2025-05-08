@@ -350,6 +350,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Aux service & hypermedia update, planning, docker.|Toni Kolehmainen|7|
 |Client, deployment, documentation|Miiro Kuosmanen|| 
-|||| 
+|Swagger Api, Test cases|Haseeb Rehman|| 
 |||| 
 |||| 

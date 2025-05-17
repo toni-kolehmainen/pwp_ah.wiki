@@ -44,11 +44,9 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 ## Student name
 ---
-Haseeb Ur Rehman
-
 
 :pencil2: *Write the name of the student that wrote this section*
-
+Haseeb Ur Rehman
 ---
 ## Future Work
 <details>
@@ -61,8 +59,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 </bloquote>
 
-I would develop a graphical representation (Means Figma design) of the requirements, which will help us to write api's more precisely. Also, the testing of API's should be on one common platform, either Swagger or Postman. Along with this, the super admin role should be on top, and it needs to be done with a web panel. Further, the idea of Toni is very good, and I agree with that.
-
 </details>
 
 ---
@@ -71,6 +67,7 @@ I would develop a graphical representation (Means Figma design) of the requireme
 
 :pencil2: *Write here your text*
 
+I would develop a graphical representation (Means Figma design) of the requirements, which will help us to write api's more precisely. Also, the testing of API's should be on one common platform, either Swagger or Postman. Along with this, the super admin role should be on top, and it needs to be done with a web panel. Further, the idea of Toni is very good, and I agree with that.
 ---
 
 ## Lessons learnt
@@ -98,6 +95,7 @@ The group task distribution needs to be better, and in my mind, making a Figma d
 But I would appreciate my team members who helped me throughout, and I learnt from their experience and working styles.
 
 For me, the exciting part was always a meeting with Ivan, where I could confront my shortcomings and get real advice, which really improved my way of thinking about development.
+
 ---
 
 
@@ -121,6 +119,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 The difficulties were in communication, from my side, as I mentioned, due to less experience, I was avoiding my questions in a group, and that cost me and my mates a lot in this project. Secondly, when I am done with my task, I don't discuss or have any meetings, that's how we move from here. So for me the making an aligned mindset was difficult. 
 The easiest part was to have a discussion with the team, due to their prior knowledge, they guided me very well, and whenever I asked, I found the task very easy.
+
 ---
 
 ## Comments about the course

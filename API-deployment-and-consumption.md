@@ -53,6 +53,9 @@ You can get a maximum of 26 points after completing this section. You can check 
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
+This project includes a command-line client application written in Rust. The client interacts with the RESTful API for an auction platform, allowing users to perform various operations such as managing users, items, auctions, and bids directly from the terminal.
+
+This CLI was chosen because it’s fast, lightweight, and cross-platform. Rust was also used for learning purposes and extra challenge. The CLI supports both traditional command-based usage and an interactive, hypermedia-driven experience that dynamically follows links and reads input schemas from the API.
 
 <bloquote>
 You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. <strong>You must also state what is the functionality provided by the RESTful API used by this application.</strong>

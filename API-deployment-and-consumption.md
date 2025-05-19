@@ -53,9 +53,6 @@ You can get a maximum of 26 points after completing this section. You can check 
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
-This project includes a command-line client application written in Rust. The client interacts with the RESTful API for an auction platform, allowing users to perform various operations such as managing users, items, auctions, and bids directly from the terminal.
-
-This CLI was chosen because it’s fast, lightweight, and cross-platform. Rust was also used for learning purposes and extra challenge. The CLI supports both traditional command-based usage and an interactive, hypermedia-driven experience that dynamically follows links and reads input schemas from the API.
 
 <bloquote>
 You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. <strong>You must also state what is the functionality provided by the RESTful API used by this application.</strong>
@@ -66,8 +63,23 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2: This project includes a command-line client application written in Rust. The client interacts with the RESTful API for an auction platform, allowing users to perform various operations such as managing users, items, auctions, and bids directly from the terminal.
 
+The main goal of the application is to provide a lightweight and efficient way to interact with the auction system without needing a browser-based UI. It allows developers, testers, or advanced users to quickly perform operations, debug data, or automate tasks in a flexible, scriptable environment.
+
+This CLI was chosen because it is fast, portable, and suited for automation and scripting workflows. Rust was also selected for educational purposes and to add extra challenge through strong typing, performance, and safety.
+
+The CLI supports both a traditional command-based interface (e.g., client commdand users fetch-users) and an interactive hypermedia-driven mode that dynamically discovers available API actions using link relations (_links) and generates input prompts based on schema definitions (/profile/...).
+### RESTful API Functionality Used
+
+The client uses the following RESTful API endpoints:
+
+- **Users** (`/api/users`): Create, read, update, delete users
+- **Items** (`/api/items`): Manage auction items
+- **Auctions** (`/api/auctions`): Create, fetch, and delete auctions
+- **Bids** (`/api/bids`): Place and manage bids
+- **Categories** (`/api/categories`): Create and manage categories
+- **Hypermedia Controls** (`_links`, `_embedded`): Navigate resources dynamically
 ---
 
 ### Functional requirements
@@ -163,6 +175,17 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+#### Interactive mode:
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/start.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/interactive_start.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/users.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/users_embedded.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/users_select_embedded.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/categories.png"></img>
+
+#### Command mode:
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/command_start.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/command_user.png"></img>
 ---
 
 

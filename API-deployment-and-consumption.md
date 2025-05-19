@@ -102,6 +102,65 @@ Provide a use case diagram of your application. For each case, specify which is 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
 ---
+## Functional Requirements
+
+The CLI client supports the following use cases, each mapped to specific API resources and methods.
+
+---
+
+### 👤 User Management
+
+| Use Case             | API Endpoint               | HTTP Method |
+|----------------------|----------------------------|-------------|
+| List all users       | `/api/users`               | GET         |
+| Fetch user by ID     | `/api/users/:id`           | GET         |
+| Update user          | `/api/users/:id`           | PUT         |
+| Delete user          | `/api/users/:id`           | DELETE      |
+| Login as user        | `/api/users/login`         | POST        |
+
+---
+
+### 📦 Item Management
+
+| Use Case             | API Endpoint               | HTTP Method |
+|----------------------|----------------------------|-------------|
+| List all items       | `/api/items`               | GET         |
+| Fetch item by ID     | `/api/items/:id`           | GET         |
+| Create new item      | `/api/items`               | POST        |
+| Update item          | `/api/items/:id`           | PUT         |
+| Delete item          | `/api/items/:id`           | DELETE      |
+
+---
+
+### 🏷️ Category Management
+
+| Use Case               | API Endpoint             | HTTP Method |
+|------------------------|--------------------------|-------------|
+| List all categories    | `/api/categories`        | GET         |
+| Create new category    | `/api/categories`        | POST        |
+| Delete category        | `/api/categories/:id`    | DELETE      |
+
+---
+
+### 🔨 Auction Management
+
+| Use Case               | API Endpoint               | HTTP Method |
+|------------------------|----------------------------|-------------|
+| List all auctions      | `/api/auctions`            | GET         |
+| Fetch auction by ID    | `/api/auctions/:id`        | GET         |
+| Create new auction     | `/api/auctions`            | POST        |
+| Delete auction         | `/api/auctions/:id`        | DELETE      |
+
+---
+
+### 💰 Bid Management
+
+| Use Case             | API Endpoint               | HTTP Method |
+|----------------------|----------------------------|-------------|
+| List all bids        | `/api/bids`                | GET         |
+| Fetch bid by ID      | `/api/bids/:id`            | GET         |
+| Create new bid       | `/api/bids`                | POST        |
+| Delete bid           | `/api/bids/:id`            | DELETE      |
 
 
 ## Client design
@@ -123,7 +182,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 :pencil2: *Add your diagrams here*
 
 ---
-
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/gui.png"></img>
 ### Screen workflow
 
 <details>
@@ -141,7 +200,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
-
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/flow.drawio.png"></img>
 ## Client implementation
 
 <details>
@@ -367,7 +426,8 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.
+Used AI here and there for client application. Mostly to understand things
 
 ---
 
@@ -375,7 +435,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Aux service & hypermedia update, planning, docker.|Toni Kolehmainen|7|
-|Client, deployment, documentation|Miiro Kuosmanen|| 
+|Client hypermedia, tests, deployment, documentation|Miiro Kuosmanen|+50| 
 |Swagger Api, Test cases|Haseeb Rehman|| 
 |||| 
 |||| 

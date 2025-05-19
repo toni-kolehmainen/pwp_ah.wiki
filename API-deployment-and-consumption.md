@@ -74,7 +74,7 @@ The CLI supports both a traditional command-based interface (e.g., client commda
 
 The client uses the following RESTful API endpoints:
 
-- **Users** (`/api/users`): Create, read, update, delete users
+- **Users** (`/api/users`): Read, update, delete users
 - **Items** (`/api/items`): Manage auction items
 - **Auctions** (`/api/auctions`): Create, fetch, and delete auctions
 - **Bids** (`/api/bids`): Place and manage bids

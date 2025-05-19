@@ -30,6 +30,8 @@ You can get a maximum of 15 points. Those points can only be used if the student
 
 Aux service
 Data clean
+2 modes for cli (interactive and command)
+some tests for client
 
 
 # Resources allocation
